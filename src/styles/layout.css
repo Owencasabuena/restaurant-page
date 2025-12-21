@@ -1,0 +1,39 @@
+body {
+    font-family: "Outfit", sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: oklch(100% 0.00011 271.152);
+    padding: 0px 1.5rem;
+}
+
+.header__logo {
+    height: auto;
+    width: 50px;
+}
+
+.header__nav-list {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.header__nav-button {
+    all: unset;
+    font-size: 1rem;
+    padding: 20px 0px;
+    transition: color 0.5s ease; 
+}
+
+.header__nav-button:hover {
+    color: #007e4a;
+}
+
+.header__nav-button--active {
+    padding-bottom: 22px;
+    border-bottom: solid 5px oklch(52.166% 0.12551 156.448);
+}
+
