@@ -13,7 +13,13 @@ function clearContent() {
 }
 
 function setActiveButton(activeButton) {
+    const buttons = document.querySelectorAll('.header__nav-button');
 
+    buttons.forEach(button => {
+        button.classList.remove('header__nav-button--active');
+    });
+
+    activeButton.classList.add('header__nav-button--active');
 }
 
 function switchTab(tabName, button) {

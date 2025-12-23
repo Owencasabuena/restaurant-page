@@ -1,0 +1,19 @@
+.contact__title {
+    font-size: 36px;
+    text-align: center;
+}
+
+.contact__section {
+    margin: 48px 0px;
+    padding: 0px 40px;
+}
+
+.contact__section-title {
+    font-size: 36px;
+}
+
+.contact__section-text {
+    padding-top: 20px;
+    font-size: 19px;
+}
+
